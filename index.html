@@ -4,43 +4,78 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>D-ilm | Free Online Education</title>
+  <title>D-ilm | Student Portal</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h2>D-ilm</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#courses">Courses</a>
-      <a href="#login">Student Login</a>
-    </nav>
-  </header>
+<header class="header">
+  <a href="#home" class="logo">
+    <div class="logo-icon">D</div>
+    <div>
+      <h2>D-ilm</h2>
+      <span>Learn • Grow • Achieve</span>
+    </div>
+  </a>
 
-  <section id="home" class="hero">
-    <h1>Welcome to D-ilm</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#login" class="nav-btn">Student Portal</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <span class="tag">FREE ONLINE EDUCATION</span>
+    <h1>Welcome to <span>D-ilm</span></h1>
     <h2>Knowledge for Everyone</h2>
-    <p>Free online education for school and college students.</p>
-    <a class="btn" href="#login">Student Login</a>
-  </section>
+    <p>
+      Learn, explore and achieve your dreams with
+      free quality education for school and college students.
+    </p>
+    <a class="btn" href="#login">Enter Student Portal →</a>
+  </div>
+</section>
 
-  <section id="about">
-    <h2>About D-ilm</h2>
-    <p>D-ilm is a free online educational institute dedicated to
-    providing quality learning opportunities for everyone.</p>
-  </section>
+<section id="about" class="section">
+  <h2>About <span>D-ilm</span></h2>
+  <p>
+    D-ilm is a free online educational institute dedicated
+    to providing quality learning opportunities for everyone.
+    Our mission is to make education accessible to all.
+  </p>
+</section>
 
-  <section id="courses">
-    <h2>Our Courses</h2>
-    <p>Explore educational resources and learning programmes.</p>
-  </section>
+<section id="courses" class="section courses">
+  <h2>Explore Our Learning</h2>
+  <p>Discover educational resources and learning programmes.</p>
 
-  
-<section id="login">
-  <h2>D-ilm Student Portal</h2>
-  <p>Access your learning account</p>
+  <div class="course-grid">
+    <div class="course-card">
+      <h3>School Education</h3>
+      <p>Learning support for school students.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>College Education</h3>
+      <p>Academic resources for college students.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Online Classes</h3>
+      <p>Learn from anywhere, anytime.</p>
+    </div>
+  </div>
+</section>
+
+<section id="login" class="portal section">
+  <div class="portal-heading">
+    <div class="logo-icon">D</div>
+    <h2>D-ilm Student Portal</h2>
+    <p>Your learning journey starts here.</p>
+  </div>
 
   <div class="login-box">
     <h3>Student Registration</h3>
@@ -54,7 +89,7 @@
     <button onclick="registerStudent(
       document.getElementById('regEmail').value,
       document.getElementById('regPassword').value
-    )">Register</button>
+    )">Create Account</button>
 
     <hr>
 
@@ -69,17 +104,19 @@
     <button onclick="loginStudent(
       document.getElementById('loginEmail').value,
       document.getElementById('loginPassword').value
-    )">Login</button>
+    )">Login to Dashboard</button>
 
-    <button onclick="logoutStudent()">Logout</button>
+    <button class="logout-btn"
+      onclick="logoutStudent()">Logout</button>
   </div>
 </section>
 
+<footer>
+  <h2>D-ilm</h2>
+  <p>Learn • Grow • Achieve</p>
+  <p>© 2026 D-ilm. All Rights Reserved.</p>
+</footer>
 
-  <footer>
-    <p>© 2026 D-ilm. All Rights Reserved.</p>
-  </footer>
 <script type="module" src="script.js"></script>
-
 </body>
 </html>
