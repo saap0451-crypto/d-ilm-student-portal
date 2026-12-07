@@ -299,3 +299,266 @@ footer p {
     padding: 45px 6%;
   }
 }
+/* D-ilm Registration and Login Design */
+
+.portal {
+  background: #f0f8f3;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.portal-heading {
+  margin-bottom: 28px;
+}
+
+.portal-heading .logo-icon {
+  margin: 0 auto 15px;
+  background: #087653;
+  color: white;
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.portal-heading h2 {
+  color: #075c3e;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.portal-heading p {
+  color: #64756b;
+}
+
+.login-box {
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 32px 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 80, 50, 0.10);
+  text-align: center;
+}
+
+.login-box h3 {
+  color: #087653;
+  font-size: 23px;
+  margin-bottom: 24px;
+}
+
+.login-box input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  margin-bottom: 16px;
+  border: 1px solid #d4e5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #f8fcf9;
+}
+
+.login-box input:focus {
+  border-color: #087653;
+  box-shadow: 0 0 0 3px rgba(8, 118, 83, 0.10);
+}
+
+.login-box button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #087653;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-box button:hover {
+  background: #065c40;
+}
+
+.login-box hr {
+  border: 0;
+  border-top: 1px solid #e5eee8;
+  margin: 25px 0;
+}
+
+.switch-text {
+  color: #64756b;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.switch-text a {
+  color: #087653;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+.login-box .logout-btn {
+  background: #e9f2ed;
+  color: #087653;
+  margin-top: 20px;
+}
+
+.login-box .logout-btn:hover {
+  background: #dcebe2;
+}
+
+@media (max-width: 480px) {
+  .portal {
+    padding: 45px 15px;
+  }
+
+  .login-box {
+    padding: 25px 18px;
+  }
+
+  .portal-heading h2 {
+    font-size: 23px;
+  }
+}
+
+/* D-ilm Registration and Login Design */
+
+.portal {
+  background: #f0f8f3;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.portal-heading {
+  margin-bottom: 28px;
+}
+
+.portal-heading .logo-icon {
+  margin: 0 auto 15px;
+  background: #087653;
+  color: white;
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.portal-heading h2 {
+  color: #075c3e;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.portal-heading p {
+  color: #64756b;
+}
+
+.login-box {
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 32px 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 80, 50, 0.10);
+  text-align: center;
+}
+
+.login-box h3 {
+  color: #087653;
+  font-size: 23px;
+  margin-bottom: 24px;
+}
+
+.login-box input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  margin-bottom: 16px;
+  border: 1px solid #d4e5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #f8fcf9;
+}
+
+.login-box input:focus {
+  border-color: #087653;
+  box-shadow: 0 0 0 3px rgba(8, 118, 83, 0.10);
+}
+
+.login-box button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #087653;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-box button:hover {
+  background: #065c40;
+}
+
+.login-box hr {
+  border: 0;
+  border-top: 1px solid #e5eee8;
+  margin: 25px 0;
+}
+
+.switch-text {
+  color: #64756b;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.switch-text a {
+  color: #087653;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+.login-box .logout-btn {
+  background: #e9f2ed;
+  color: #087653;
+  margin-top: 20px;
+}
+
+.login-box .logout-btn:hover {
+  background: #dcebe2;
+}
+
+@media (max-width: 480px) {
+  .portal {
+    padding: 45px 15px;
+  }
+
+  .login-box {
+    padding: 25px 18px;
+  }
+
+  .portal-heading h2 {
+    font-size: 23px;
+  }
+}
