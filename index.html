@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,7 +23,7 @@
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#courses">Courses</a>
-    <a href="#login" class="nav-btn">Student Portal</a>
+    <a href="#portal" class="nav-btn">Student Portal</a>
   </nav>
 </header>
 
@@ -35,7 +36,7 @@
       Learn, explore and achieve your dreams with
       free quality education for school and college students.
     </p>
-    <a class="btn" href="#login">Enter Student Portal →</a>
+    <a class="btn" href="#portal">Enter Student Portal →</a>
   </div>
 </section>
 
@@ -70,44 +71,103 @@
   </div>
 </section>
 
-<section id="login" class="portal section">
+<!-- STUDENT PORTAL -->
+<section id="portal" class="portal section">
+
   <div class="portal-heading">
     <div class="logo-icon">D</div>
     <h2>D-ilm Student Portal</h2>
-    <p>Your learning journey starts here.</p>
+    <p>Access your learning account</p>
   </div>
 
   <div class="login-box">
-    <h3>Student Registration</h3>
 
-    <input type="email" id="regEmail"
-      placeholder="Enter your email">
+    <!-- REGISTRATION WINDOW: FIRST PAGE -->
+    <div id="registerPanel">
 
-    <input type="password" id="regPassword"
-      placeholder="Create password">
+      <h3>Student Registration</h3>
 
-    <button onclick="registerStudent(
-      document.getElementById('regEmail').value,
-      document.getElementById('regPassword').value
-    )">Create Account</button>
+      <input
+        type="email"
+        id="regEmail"
+        placeholder="Enter your email"
+        autocomplete="email"
+        required
+      >
 
-    <hr>
+      <input
+        type="password"
+        id="regPassword"
+        placeholder="Create password"
+        autocomplete="new-password"
+        required
+      >
 
-    <h3>Student Login</h3>
+      <button type="button" onclick="registerStudent(
+        document.getElementById('regEmail').value,
+        document.getElementById('regPassword').value
+      )">
+        Register
+      </button>
 
-    <input type="email" id="loginEmail"
-      placeholder="Enter your email">
+      <hr>
 
-    <input type="password" id="loginPassword"
-      placeholder="Enter password">
+      <p class="switch-text">
+        Already registered?
+        <a href="#portal" onclick="showPortal('login')">
+          Login here
+        </a>
+      </p>
 
-    <button onclick="loginStudent(
-      document.getElementById('loginEmail').value,
-      document.getElementById('loginPassword').value
-    )">Login to Dashboard</button>
+    </div>
 
-    <button class="logout-btn"
-      onclick="logoutStudent()">Logout</button>
+    <!-- LOGIN WINDOW: SECOND PAGE -->
+    <div id="loginPanel" style="display: none;">
+
+      <h3>Student Login</h3>
+
+      <input
+        type="email"
+        id="loginEmail"
+        placeholder="Enter your email"
+        autocomplete="email"
+        required
+      >
+
+      <input
+        type="password"
+        id="loginPassword"
+        placeholder="Enter password"
+        autocomplete="current-password"
+        required
+      >
+
+      <button type="button" onclick="loginStudent(
+        document.getElementById('loginEmail').value,
+        document.getElementById('loginPassword').value
+      )">
+        Login
+      </button>
+
+      <hr>
+
+      <p class="switch-text">
+        New student?
+        <a href="#portal" onclick="showPortal('register')">
+          Register here
+        </a>
+      </p>
+
+    </div>
+
+    <button
+      type="button"
+      class="logout-btn"
+      onclick="logoutStudent()"
+    >
+      Logout
+    </button>
+
   </div>
 </section>
 
@@ -117,6 +177,32 @@
   <p>© 2026 D-ilm. All Rights Reserved.</p>
 </footer>
 
+<!-- WINDOW SWITCHING -->
+<script>
+  function showPortal(windowName) {
+
+    const registerPanel =
+      document.getElementById("registerPanel");
+
+    const loginPanel =
+      document.getElementById("loginPanel");
+
+    if (windowName === "login") {
+      registerPanel.style.display = "none";
+      loginPanel.style.display = "block";
+    } else {
+      loginPanel.style.display = "none";
+      registerPanel.style.display = "block";
+    }
+
+    document.getElementById("portal").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+</script>
+
+<!-- FIREBASE -->
 <script type="module" src="script.js"></script>
+
 </body>
 </html>
