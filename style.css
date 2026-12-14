@@ -562,3 +562,87 @@ footer p {
     font-size: 23px;
   }
 }
+/* D-ilm Student Dashboard */
+
+.dashboard-welcome {
+  background: linear-gradient(120deg, #075c3e, #15966c);
+  color: white;
+  padding: 28px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.dashboard-welcome h1 {
+  margin-top: 0;
+}
+
+.dashboard-welcome p {
+  line-height: 1.6;
+}
+
+/* Six-grid layout */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.dashboard-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #e5eee8;
+  box-shadow: 0 3px 12px rgba(0, 80, 50, 0.08);
+  min-width: 0;
+}
+
+.dashboard-card h3 {
+  color: #087653;
+  font-size: 17px;
+}
+
+.dashboard-card p {
+  color: #52645c;
+  line-height: 1.5;
+}
+
+.dashboard-card a {
+  color: #087653;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.dashboard-content {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  margin: 20px 0;
+}
+
+.dashboard-content h2 {
+  color: #075c3e;
+}
+
+/* Tablet and desktop */
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 360px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
