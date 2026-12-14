@@ -25,16 +25,24 @@ const auth = getAuth(app);
 
 console.log("D-ilm Firebase connected!");
 
-// Student Registration
+// STUDENT REGISTRATION
 window.registerStudent = async (email, password) => {
   try {
+    email = email.trim();
+
+    if (!email || !password) {
+      alert("Please enter your email and password.");
+      return null;
+    }
+
     const result = await createUserWithEmailAndPassword(
-      auth, email, password
+      auth,
+      email,
+      password
     );
 
-    alert("Login successful! Welcome to D-ilm.");
+    alert("Registration successful! Welcome to D-ilm.");
 
-window.location.href = "dashboard.html";
     return result.user;
 
   } catch (error) {
@@ -43,15 +51,23 @@ window.location.href = "dashboard.html";
   }
 };
 
-// Student Login
+// STUDENT LOGIN
 window.loginStudent = async (email, password) => {
   try {
+    email = email.trim();
+
+    if (!email || !password) {
+      alert("Please enter your email and password.");
+      return null;
+    }
+
     const result = await signInWithEmailAndPassword(
-      auth, email, password
+      auth,
+      email,
+      password
     );
 
     alert("Login successful! Welcome to D-ilm.");
-    window.location.href = "dashboard.html";
 
     return result.user;
 
@@ -61,24 +77,50 @@ window.loginStudent = async (email, password) => {
   }
 };
 
-// Student Logout
+// STUDENT LOGOUT
 window.logoutStudent = async () => {
   try {
     await signOut(auth);
 
-    alert("You have logged out.");
-    window.location.href = "index.html#login";
+    alert("You have logged out successfully.");
+
+    window.showStudentLogin();
 
   } catch (error) {
     alert(error.message);
   }
 };
 
-// Check student login status
+// CHECK STUDENT LOGIN STATUS
 onAuthStateChanged(auth, (user) => {
+
+  const dashboard =
+    document.getElementById("studentDashboard");
+
+  const portal =
+    document.getElementById("portal");
+
   if (user) {
+
     console.log("Logged in student:", user.email);
+
+    // Open dashboard automatically
+    if (typeof window.showStudentDashboard === "function") {
+      window.showStudentDashboard(user);
+    }
+
   } else {
+
     console.log("No student logged in.");
+
+    // Hide dashboard if student is logged out
+    if (dashboard) {
+      dashboard.style.display = "none";
+    }
+
+    // Show login/registration portal
+    if (portal) {
+      portal.style.display = "block";
+    }
   }
 });
